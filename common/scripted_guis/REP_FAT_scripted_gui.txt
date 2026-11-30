@@ -3,43 +3,36 @@ scripted_gui = {
 		window_name = "REP_FAT_SuperEvent_ui_window"
 		context_type = player_context
 		visible = {
-			has_country_flag = REP_FAT_SuperEvent_ui_flag
+			OR = {
+				has_country_flag = FAT_Griffonia_Rebirth_SuperEvent
+				has_country_flag = FAT_JISUIHUANGGUAN_SuperEvent
+				has_country_flag = REP_FAT_SuperEvent_ui_flag
+			}
 		}
 		effects = {
-			REP_FAT_SuperEvent_close_click = { #元素名称_click 此处写左键点击某个元素时触发的效果
-				clr_country_flag = REP_FAT_SuperEvent_ui_flag
-				###以下清除特定超事件的国家flag
-				clr_country_flag = test_SuperEvent_flag
-            }
+			REP_FAT_SuperEvent_close_click = {
+				if = {
+					limit = { has_country_flag = FAT_Griffonia_Rebirth_SuperEvent }
+					clr_country_flag = FAT_Griffonia_Rebirth_SuperEvent
+				}
+				else_if = {
+					limit = { has_country_flag = FAT_JISUIHUANGGUAN_SuperEvent }
+					clr_country_flag = FAT_JISUIHUANGGUAN_SuperEvent
+				}
+				else = {
+					clr_country_flag = REP_FAT_SuperEvent_ui_flag
+					clr_country_flag = test_SuperEvent_flag
+				}
+			}
 		}
 		ai_enabled = {
 			always = no
 		}
 		properties = {
-            REP_FAT_SuperEvent_picture = {
-                image = [SuperEvent_background_picture]
-            }
-        }
-	}
-	FAT_JISUIHUANGGUAN_SuperEvent_ui = {
-		window_name = "REP_FAT_SuperEvent_ui_window"
-		context_type = player_context
-		visible = {
-			has_country_flag = FAT_JISUIHUANGGUAN_SuperEvent
+			REP_FAT_SuperEvent_picture = {
+				image = [SuperEvent_background_picture]
+			}
 		}
-		effects = {
-			REP_FAT_SuperEvent_close_click = { #元素名称_click 此处写左键点击某个元素时触发的效果
-				clr_country_flag = FAT_JISUIHUANGGUAN_SuperEvent
-            }
-		}
-		ai_enabled = {
-			always = no
-		}
-		properties = {
-            REP_FAT_SuperEvent_picture = {
-                image = [SuperEvent_background_picture]
-            }
-        }
 	}
 	REP_FAT_Open_the_south_event_ui = {
 		window_name = "REP_FAT_the_south_event_ui_button"

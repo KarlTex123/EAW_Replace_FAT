@@ -12,6 +12,10 @@ music = {
 	song = "moon_means_my_heart"
 }
 
+music = {
+	song = "REP_FAT_Griffonia_Rebirth"
+}
+
 
 
 

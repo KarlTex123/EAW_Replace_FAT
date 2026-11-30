@@ -48,5 +48,8 @@
 		file = "SuperEvents/FINAL_ATTACK.ogg"
 		volume = 2
 	}
-
-	
+	music = {
+		name = "REP_FAT_Griffonia_Rebirth"
+		file = "SuperEvents/REP_FAT_Griffonia_Rebirth.ogg"
+		volume = 2
+	}

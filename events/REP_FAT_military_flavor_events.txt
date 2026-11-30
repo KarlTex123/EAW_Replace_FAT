@@ -178,6 +178,10 @@ country_event = {
     option = {
         name = FAT_MilitaryFlavor.16.a
         custom_effect_tooltip = FAT_MilitaryFlavor.16.a.tt
+        hidden_effect = {
+            set_country_flag = FAT_Griffonia_Rebirth_SuperEvent
+            scoped_play_song = REP_FAT_Griffonia_Rebirth
+        }
     }
 }
 
